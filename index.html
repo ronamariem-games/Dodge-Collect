@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Dodge & Collect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="ui">
+        <h1>⭐ Dodge & Collect</h1>
+
+        <p id="instructions">
+            Move with ← → or A/D • Collect stars ⭐ • Avoid enemies 🔴
+        </p>
+
+        <div id="scoreboard">
+            <div>Score: <span id="score">0</span></div>
+            <div>High Score: <span id="highscore">0</span></div>
+            <div>Level: <span id="level">1</span></div>
+        </div>
+    </div>
+
+    <div id="game-container">
+        <canvas id="game"></canvas>
+
+        <div id="start-screen" class="overlay">
+            <div class="menu">
+                <div class="big-icon">⭐</div>
+                <h2>DODGE & COLLECT</h2>
+                <p>Collect the stars.</p>
+                <p>Don't get hit by the enemies!</p>
+                <button id="start-btn">START GAME</button>
+            </div>
+        </div>
+
+        <div id="game-over" class="overlay hidden">
+            <div class="menu">
+                <div class="big-icon">💥</div>
+                <h2>GAME OVER</h2>
+
+                <p>Your Score</p>
+                <div id="final-score">0</div>
+
+                <p>High Score</p>
+                <div id="final-highscore">0</div>
+
+                <button id="restart-btn">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mobile-controls">
+        <button id="left-btn">◀</button>
+        <button id="right-btn">▶</button>
+    </div>
+
+    <div id="tip">
+        💡 Collect stars to increase your score!
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
